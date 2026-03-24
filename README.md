@@ -1,5 +1,12 @@
 # gsi_avs30_tile
+## URL
+    https://gsi-avs30-tile.pages.dev/{z}/{x}/{y}.png
+
+## 凡例
+<img width="591" height="119" alt="名称未設定" src="https://github.com/user-attachments/assets/eae85809-fdbc-4145-9ab3-0b60a32ed496" />
+
 ## 出典
+
 [推定Vs30マップ](https://www.gsi.go.jp/chirijoho/chirijoho41046.html)・下記文献
 1. 星野 実・木村幸一・木村佳織・檜山洋平(2006)：詳細な地震防災マップの作成について－高知市の揺れやすさマップを例に－．国土地理院時報，110，65-80．
 2. Iwahashi, J., Kamiya, I., Matsuoka, M.(2010)：Regression analysis of Vs30 using topographic attributes from a 50-m DEM. Geomorphology, 117, 202-205.
