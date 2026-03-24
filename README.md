@@ -1,7 +1,4 @@
 # gsi_avs30_tile
-## URL
-    https://gsi-avs30-tile.pages.dev/{z}/{x}/{y}.png
-
 ## 凡例
 <img width="591" height="119" alt="名称未設定" src="https://github.com/user-attachments/assets/eae85809-fdbc-4145-9ab3-0b60a32ed496" />
 
